@@ -141,7 +141,7 @@ python scripts/ocr_pdf.py source.pdf --out work --pages all --dpi 240
 | `output_name` | 显式指定文件名（不含 `.pdf`），一般不用 |
 | `output_dir` | 最终 PDF 目录，默认 `final`（相对 `report.json` 所在目录） |
 | `report_no` | 实验序号，写入文件名和页眉 |
-| `title` | 实验主题，用于文件名与封面 |
+| `title` | 实验主题，用于封面与文档属性；`naming: "no_number"` 时也进文件名 |
 | `identity.every_page` | 每页显示姓名/学号 |
 | `identity.banner` | 首页左上角单独显示姓名/学号 |
 | `header.first_page` | 首页是否显示页眉；标题页通常设 `false` |

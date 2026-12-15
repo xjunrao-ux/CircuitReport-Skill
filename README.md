@@ -220,7 +220,7 @@ python "$SKILL/scripts/validate_report.py" report10.json
 | 字段 | 作用 |
 |---|---|
 | `source_pdf` | 原报告 PDF，相对或绝对路径（必填） |
-| `report_no` / `title` | 实验序号与标题，用于文件名、封面、页眉（必填） |
+| `report_no` / `title` | 实验序号与标题（必填）；`report_no` 用于实验命名与页眉，`title` 用于封面、文档属性及 `no_number` 文件名 |
 | `student` | `{"name": "…", "student_id": "…"}`；缺省用 `SKILL.md` 中的默认值 |
 | `include_source` | `true` 保留原 PDF 页并追加附页（默认）；`false` 从头重建整份报告 |
 | `naming` | `teacher` → `学号 姓名 实验X.pdf`；`no_number` → `电路基础实验报告：{title}.pdf` |
